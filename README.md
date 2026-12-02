@@ -8,7 +8,7 @@ Final results in results folder :
 
 To re-run, delete figures and tables folders from presentation and report folder.
 
-Open Final Project.Rproj in IDE, or open any file from analysis folder and run setwd("path/to/repository") to set file path to repository root folder
+Open Final Project.Rproj in IDE, or open any file from analysis folder and run `setwd("path/to/repository")` to set file path to repository root folder
 
 Run from this folder, in order:
 
