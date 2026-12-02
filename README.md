@@ -1,5 +1,13 @@
 # Prague Café Project – Batch 1 (cappuccino price and location)
 
+Final results in results folder : 
+
+    cafe_report.pdf
+    results_defense.pdf
+    slides.pdf
+
+To re-run, delete figures and tables folders from presentation and report folder.
+
 Run from this folder, in order:
 
     Rscript analysis/01_cleaning.R
@@ -8,3 +16,4 @@ Run from this folder, in order:
 
 Packages: ggplot2, dplyr, xtable, sandwich, lmtest, car, boot, scales, broom, tidyr, readr.
 Benchmark guess set to 90.
+
